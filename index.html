@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Menu Cocktail</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#5f80d8;
+    overflow-x:hidden;
+}
+
+/* SECTION */
+
+.hero{
+    position:relative;
+    padding:40px 20px 0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* TITRES */
+
+.hero h1{
+    color:white;
+    font-size:56px;
+    margin-bottom:10px;
+    text-align:center;
+}
+
+.hero p{
+    color:white;
+    font-size:22px;
+    margin-bottom:50px;
+    text-align:center;
+}
+
+/* IMAGE */
+
+.menu-image{
+    width:100%;
+    max-width:760px;
+    position:relative;
+    z-index:2;
+}
+
+.menu-image img{
+    width:100%;
+    display:block;
+    border-radius:14px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* VAGUE */
+
+.wave{
+    position:relative;
+    width:calc(100% + 40px);
+    margin:clamp(-540px,-50vw,-180px) -20px 0;
+    z-index:1;
+}
+
+.wave svg{
+    width:100%;
+    height:clamp(520px,60vw,760px);
+    display:block;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:18px;
+        margin-bottom:30px;
+    }
+
+    .wave{
+        margin-top:clamp(-340px,-75vw,-170px);
+    }
+
+    .wave svg{
+        height:520px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+    <h1>Menu</h1>
+
+    <p>Menu de cocktail alcoolisée</p>
+
+    <div class="menu-image">
+
+        <img src="cocktail.png" alt="Menu Cocktail">
+
+    </div>
+
+    <div class="wave">
+
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+
+        <path fill="#f4f4f4"
+        d="M0,96L80,85.3C160,75,320,53,480,58.7C640,64,800,96,960,80C1120,64,1280,32,1360,16L1440,0L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z">
+        </path>
+
+    </svg>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
